@@ -1,0 +1,9 @@
+torch
+torchvision
+torchaudio
+kaggle
+huggingface_hub
+Pillow
+matplotlib
+tqdm
+scikit-learn
